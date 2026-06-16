@@ -17,12 +17,6 @@ avec affichage textuel de l'environnement et tests unitaires.
 - Langage : C++
 - Paradigme : Programmation modulaire
 
-## Compilation & Exécution
-```bash
-g++ -o termites main.cpp
-./termites
-```
-
 ## Contexte académique
 Université Paris-Saclay — L1 Portail Maths-Informatique
 Cours : Programmation Modulaire
